@@ -4,8 +4,8 @@
 // Every red PLACEHOLDER tag on the page disappears by itself once its value is replaced.
 window.FRONT_DESK_CONFIG = {
   email: "hello@example.com",       // PLACEHOLDER: contact email (Gmail)
-  phone: "+27 00 000 0000",         // PLACEHOLDER: contact phone number
-  whatsapp: "+27 00 000 0000",      // PLACEHOLDER: WhatsApp number that receives demo requests
+  phone: "+27 66 329 5057",         // contact phone number (calls)
+  whatsapp: "+27 66 329 5057",      // WhatsApp number that receives demo requests
 
   // The live demo line that visitors can call. Voice only. Shown in the header and in the "Talk to it yourself" section.
   demoLine: "+27872500978",
