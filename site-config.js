@@ -3,7 +3,7 @@
 // PLACEHOLDERS: replace the three contact values below with your real details.
 // Every red PLACEHOLDER tag on the page disappears by itself once its value is replaced.
 window.FRONT_DESK_CONFIG = {
-  email: "hello@example.com",       // PLACEHOLDER: contact email (Gmail)
+  email: "support@frontdeskal.co.za", // contact email
   phone: "+27 66 329 5057",         // contact phone number (calls)
   whatsapp: "+27 66 329 5057",      // WhatsApp number that receives demo requests
 
